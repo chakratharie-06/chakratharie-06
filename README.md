@@ -1,24 +1,12 @@
 <div align="center">
 
-<!-- Animated Header -->
-<!-- Delete the broken capsule-render.vercel.app <img> line at the top -->
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/chakratharie-06/chakratharie-06/main/profile-card.svg" width="100%" alt="Chakratharie V - Terminal Profile"/>
-</div>
-
-
+<!-- Animated Typing Intro -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FF3333&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Chakratharie+V.;AI+%26+Machine+Learning+Enthusiast;Building+Intelligent+Solutions;Exploring+Deep+Learning+%26+Generative+AI;Turning+Ideas+Into+Real+Projects" alt="Typing SVG"/>
 
-</div>
-
----
-
 <!-- Custom Red Terminal Profile Card -->
-<div align="center">
-  <img src="./profile-card.svg" width="100%" alt="Chakratharie V - Terminal Profile"/>
-</div>
+<img src="https://raw.githubusercontent.com/chakratharie-06/chakratharie-06/main/profile-card.svg" width="100%" alt="Chakratharie V - Terminal Profile"/>
 
+</div>
 
 ---
 
