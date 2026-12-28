@@ -1,7 +1,12 @@
 <div align="center">
 
 <!-- Animated Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,50:400000,100:ff0000&height=180&section=header&text=CHAKRATHARIE%20V&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20ML%20ENGINEER%20%7C%20SOFTWARE%20DEVELOPER&descAlignY=55&descSize=15"/>
+<!-- Delete the broken capsule-render.vercel.app <img> line at the top -->
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/chakratharie-06/chakratharie-06/main/profile-card.svg" width="100%" alt="Chakratharie V - Terminal Profile"/>
+</div>
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FF3333&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Chakratharie+V.;AI+%26+Machine+Learning+Enthusiast;Building+Intelligent+Solutions;Exploring+Deep+Learning+%26+Generative+AI;Turning+Ideas+Into+Real+Projects" alt="Typing SVG"/>
 
