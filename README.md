@@ -14,6 +14,7 @@
   <img src="./profile-card.svg" width="100%" alt="Chakratharie V - Terminal Profile"/>
 </div>
 
+
 ---
 
 ## `> about_me.exe`
