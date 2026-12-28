@@ -9,28 +9,12 @@
 
 ---
 
+<!-- Custom Red Terminal Profile Card -->
 <div align="center">
-  <img src="./profile-card.svg" width="100%" alt="Chakratharie V - Terminal Profile" />
+  <img src="./profile-card.svg" width="100%" alt="Chakratharie V - Terminal Profile"/>
 </div>
 
-
-```bash
-$ initializing profile...
-
-NAME       : Chakratharie V
-ROLE       : AI & ML Student | Developer
-EDUCATION  : B.Tech - Artificial Intelligence & Machine Learning
-COLLEGE    : SNS College of Technology
-YEAR       : 3rd Year
-LOCATION   : Tamil Nadu, India
-
-CURRENTLY  : Building AI-powered applications
-INTERESTS  : Machine Learning | Deep Learning | Generative AI
-             Full Stack Development | Data Science
-
-MISSION    : Learn. Build. Innovate. Repeat.
-STATUS     : Always Exploring New Technologies...
-```
+---
 
 ## `> about_me.exe`
 
