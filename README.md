@@ -9,7 +9,10 @@
 
 ---
 
-## `> whoami`
+<div align="center">
+  <img src="./profile-card.svg" width="100%" alt="Chakratharie V - Terminal Profile" />
+</div>
+
 
 ```bash
 $ initializing profile...
