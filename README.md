@@ -1,4 +1,3 @@
- 
 <div align="center">
 
 <!-- Animated Header -->
@@ -115,13 +114,10 @@ A machine learning project designed to identify potentially fraudulent job posti
 ## `> github_analytics`
 
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=chakratharie-06&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF3333&icon_color=FF3333&text_color=FFFFFF"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chakratharie-06&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF3333&text_color=FFFFFF"/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=chakratharie-06&theme=dark&hide_border=true&background=0D1117&ring=FF3333&fire=FF3333&currStreakLabel=FF3333"/>
-
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=chakratharie-06&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF3333&icon_color=FF3333&text_color=FFFFFF"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chakratharie-06&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF3333&text_color=FFFFFF"/>
+  <br/>
+  <img width="70%" src="https://streak-stats.demolab.com?user=chakratharie-06&theme=dark&hide_border=true&background=0D1117&ring=FF3333&fire=FF3333&currStreakLabel=FF3333"/>
 </div>
 
 ---
@@ -130,7 +126,7 @@ A machine learning project designed to identify potentially fraudulent job posti
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
+<img src="https://raw.githubusercontent.com/chakratharie-06/chakratharie-06/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
 
 </div>
 
@@ -140,7 +136,7 @@ A machine learning project designed to identify potentially fraudulent job posti
 
 <div align="center">
 
-<a href="(https://www.linkedin.com/in/chakratharie/)">
+<a href="YOUR_LINKEDIN_URL">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-FF3333?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
