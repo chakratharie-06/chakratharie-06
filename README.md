@@ -117,7 +117,7 @@ A machine learning project designed to identify potentially fraudulent job posti
 
 <div align="center">
 
-<a href="YOUR_LINKEDIN_URL">
+<a href=["YOUR_LINKEDIN_URL"](https://www.linkedin.com/in/chakratharie/)>
 <img src="https://img.shields.io/badge/LinkedIn-Connect-FF3333?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
