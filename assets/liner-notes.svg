@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 185" width="900" height="185" role="img" aria-label="Liner Notes">
+  <defs>
+    <style>
+      .card { fill: #f7f4e9; stroke: #2b313a; stroke-width: 1.5; }
+      .header { fill: #f5dc5c; }
+      .text-dark { fill: #14171c; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .text-body { fill: #2f333b; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .text-mono { fill: #5c594e; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect class="card" x="1" y="1" width="898" height="183" rx="12" />
+  <path d="M1,13 a12,12 0 0,1 12,-12 h874 a12,12 0 0,1 12,12 v22 h-898 z" class="header" />
+  <text x="24" y="23" class="text-mono" fill="#3b3622" font-size="11" font-weight="700" letter-spacing="1.4">LINER NOTES</text>
+
+  <text x="24" y="72" class="text-dark" font-size="24" font-weight="800">Chakratharie V</text>
+  <text x="24" y="100" class="text-body" font-size="14">JavaScript developer. Working on cardioai-ecg-arrhythmia-platform right now.</text>
+  <text x="24" y="156" class="text-mono" font-size="12">Bangalore · University · 1 followers · 5 repositories · ★ 0 stars</text>
+
+  <!-- Right Emblem -->
+  <circle cx="826" cy="110" r="44" fill="#141820" stroke="#e2c84b" stroke-width="3" />
+  <circle cx="826" cy="110" r="36" fill="none" stroke="#313946" stroke-width="1" />
+  <path d="M808,118 L812,96 L820,106 L826,92 L832,106 L840,96 L844,118 Z" fill="#f5dc5c" />
+  <rect x="810" y="121" width="32" height="4" rx="1.5" fill="#f5dc5c" />
+</svg>

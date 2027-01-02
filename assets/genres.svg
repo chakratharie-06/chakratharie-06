@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 225" width="900" height="225" role="img" aria-label="Genres - Top Languages">
+  <defs>
+    <style>
+      .card { fill: #f7f4e9; stroke: #2b313a; stroke-width: 1.5; }
+      .header { fill: #f5dc5c; }
+      .text-dark { fill: #14171c; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .text-mono { fill: #5c594e; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .seg-empty { fill: #e3decb; }
+      @keyframes shimmer {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.72; }
+      }
+      .bar-anim { animation: shimmer 2.8s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect class="card" x="1" y="1" width="898" height="223" rx="12" />
+  <path d="M1,13 a12,12 0 0,1 12,-12 h874 a12,12 0 0,1 12,12 v22 h-898 z" class="header" />
+  <text x="24" y="23" class="text-mono" fill="#3b3622" font-size="11" font-weight="700" letter-spacing="1.4">GENRES</text>
+
+  <!-- Row 1: JavaScript 38% (10/25 blocks) -->
+  <rect x="24" y="54" width="12" height="12" rx="2" fill="none" stroke="#9e9b3a" stroke-width="1.8" />
+  <text x="46" y="65" class="text-dark" font-size="13" font-weight="600">JavaScript</text>
+  <g transform="translate(210, 52)" class="bar-anim">
+    <rect x="0"   width="19" height="15" rx="2" fill="#9e9b3a" /><rect x="23"  width="19" height="15" rx="2" fill="#9e9b3a" />
+    <rect x="46"  width="19" height="15" rx="2" fill="#9e9b3a" /><rect x="69"  width="19" height="15" rx="2" fill="#9e9b3a" />
+    <rect x="92"  width="19" height="15" rx="2" fill="#9e9b3a" /><rect x="115" width="19" height="15" rx="2" fill="#9e9b3a" />
+    <rect x="138" width="19" height="15" rx="2" fill="#9e9b3a" /><rect x="161" width="19" height="15" rx="2" fill="#9e9b3a" />
+    <rect x="184" width="19" height="15" rx="2" fill="#9e9b3a" /><rect x="207" width="19" height="15" rx="2" fill="#9e9b3a" />
+    <rect x="230" width="19" height="15" rx="2" class="seg-empty" /><rect x="253" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="276" width="19" height="15" rx="2" class="seg-empty" /><rect x="299" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="322" width="19" height="15" rx="2" class="seg-empty" /><rect x="345" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="368" width="19" height="15" rx="2" class="seg-empty" /><rect x="391" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="414" width="19" height="15" rx="2" class="seg-empty" /><rect x="437" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="460" width="19" height="15" rx="2" class="seg-empty" /><rect x="483" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="506" width="19" height="15" rx="2" class="seg-empty" /><rect x="529" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="552" width="19" height="15" rx="2" class="seg-empty" />
+  </g>
+  <text x="874" y="65" text-anchor="end" class="text-mono" font-size="12">38%</text>
+
+  <!-- Row 2: TypeScript 22% (6/25 blocks) -->
+  <rect x="24" y="88" width="12" height="12" rx="2" fill="none" stroke="#3178c6" stroke-width="1.8" />
+  <text x="46" y="99" class="text-dark" font-size="13" font-weight="600">TypeScript</text>
+  <g transform="translate(210, 86)" class="bar-anim" style="animation-delay:0.2s">
+    <rect x="0"   width="19" height="15" rx="2" fill="#3178c6" /><rect x="23"  width="19" height="15" rx="2" fill="#3178c6" />
+    <rect x="46"  width="19" height="15" rx="2" fill="#3178c6" /><rect x="69"  width="19" height="15" rx="2" fill="#3178c6" />
+    <rect x="92"  width="19" height="15" rx="2" fill="#3178c6" /><rect x="115" width="19" height="15" rx="2" fill="#3178c6" />
+    <rect x="138" width="19" height="15" rx="2" class="seg-empty" /><rect x="161" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="184" width="19" height="15" rx="2" class="seg-empty" /><rect x="207" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="230" width="19" height="15" rx="2" class="seg-empty" /><rect x="253" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="276" width="19" height="15" rx="2" class="seg-empty" /><rect x="299" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="322" width="19" height="15" rx="2" class="seg-empty" /><rect x="345" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="368" width="19" height="15" rx="2" class="seg-empty" /><rect x="391" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="414" width="19" height="15" rx="2" class="seg-empty" /><rect x="437" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="460" width="19" height="15" rx="2" class="seg-empty" /><rect x="483" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="506" width="19" height="15" rx="2" class="seg-empty" /><rect x="529" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="552" width="19" height="15" rx="2" class="seg-empty" />
+  </g>
+  <text x="874" y="99" text-anchor="end" class="text-mono" font-size="12">22%</text>
+
+  <!-- Row 3: Python 21% (5/25 blocks) -->
+  <rect x="24" y="122" width="12" height="12" rx="2" fill="none" stroke="#3572A5" stroke-width="1.8" />
+  <text x="46" y="133" class="text-dark" font-size="13" font-weight="600">Python</text>
+  <g transform="translate(210, 120)" class="bar-anim" style="animation-delay:0.4s">
+    <rect x="0"   width="19" height="15" rx="2" fill="#3572A5" /><rect x="23"  width="19" height="15" rx="2" fill="#3572A5" />
+    <rect x="46"  width="19" height="15" rx="2" fill="#3572A5" /><rect x="69"  width="19" height="15" rx="2" fill="#3572A5" />
+    <rect x="92"  width="19" height="15" rx="2" fill="#3572A5" /><rect x="115" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="138" width="19" height="15" rx="2" class="seg-empty" /><rect x="161" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="184" width="19" height="15" rx="2" class="seg-empty" /><rect x="207" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="230" width="19" height="15" rx="2" class="seg-empty" /><rect x="253" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="276" width="19" height="15" rx="2" class="seg-empty" /><rect x="299" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="322" width="19" height="15" rx="2" class="seg-empty" /><rect x="345" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="368" width="19" height="15" rx="2" class="seg-empty" /><rect x="391" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="414" width="19" height="15" rx="2" class="seg-empty" /><rect x="437" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="460" width="19" height="15" rx="2" class="seg-empty" /><rect x="483" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="506" width="19" height="15" rx="2" class="seg-empty" /><rect x="529" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="552" width="19" height="15" rx="2" class="seg-empty" />
+  </g>
+  <text x="874" y="133" text-anchor="end" class="text-mono" font-size="12">21%</text>
+
+  <!-- Row 4: Jupyter Notebook 13% (3/25 blocks) -->
+  <rect x="24" y="156" width="12" height="12" rx="2" fill="none" stroke="#DA5B0B" stroke-width="1.8" />
+  <text x="46" y="167" class="text-dark" font-size="13" font-weight="600">Jupyter Notebook</text>
+  <g transform="translate(210, 154)" class="bar-anim" style="animation-delay:0.6s">
+    <rect x="0"   width="19" height="15" rx="2" fill="#DA5B0B" /><rect x="23"  width="19" height="15" rx="2" fill="#DA5B0B" />
+    <rect x="46"  width="19" height="15" rx="2" fill="#DA5B0B" /><rect x="69"  width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="92"  width="19" height="15" rx="2" class="seg-empty" /><rect x="115" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="138" width="19" height="15" rx="2" class="seg-empty" /><rect x="161" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="184" width="19" height="15" rx="2" class="seg-empty" /><rect x="207" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="230" width="19" height="15" rx="2" class="seg-empty" /><rect x="253" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="276" width="19" height="15" rx="2" class="seg-empty" /><rect x="299" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="322" width="19" height="15" rx="2" class="seg-empty" /><rect x="345" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="368" width="19" height="15" rx="2" class="seg-empty" /><rect x="391" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="414" width="19" height="15" rx="2" class="seg-empty" /><rect x="437" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="460" width="19" height="15" rx="2" class="seg-empty" /><rect x="483" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="506" width="19" height="15" rx="2" class="seg-empty" /><rect x="529" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="552" width="19" height="15" rx="2" class="seg-empty" />
+  </g>
+  <text x="874" y="167" text-anchor="end" class="text-mono" font-size="12">13%</text>
+
+  <!-- Row 5: CSS 4% (1/25 blocks) -->
+  <rect x="24" y="190" width="12" height="12" rx="2" fill="none" stroke="#563d7c" stroke-width="1.8" />
+  <text x="46" y="201" class="text-dark" font-size="13" font-weight="600">CSS</text>
+  <g transform="translate(210, 188)" class="bar-anim" style="animation-delay:0.8s">
+    <rect x="0"   width="19" height="15" rx="2" fill="#563d7c" /><rect x="23"  width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="46"  width="19" height="15" rx="2" class="seg-empty" /><rect x="69"  width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="92"  width="19" height="15" rx="2" class="seg-empty" /><rect x="115" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="138" width="19" height="15" rx="2" class="seg-empty" /><rect x="161" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="184" width="19" height="15" rx="2" class="seg-empty" /><rect x="207" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="230" width="19" height="15" rx="2" class="seg-empty" /><rect x="253" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="276" width="19" height="15" rx="2" class="seg-empty" /><rect x="299" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="322" width="19" height="15" rx="2" class="seg-empty" /><rect x="345" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="368" width="19" height="15" rx="2" class="seg-empty" /><rect x="391" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="414" width="19" height="15" rx="2" class="seg-empty" /><rect x="437" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="460" width="19" height="15" rx="2" class="seg-empty" /><rect x="483" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="506" width="19" height="15" rx="2" class="seg-empty" /><rect x="529" width="19" height="15" rx="2" class="seg-empty" />
+    <rect x="552" width="19" height="15" rx="2" class="seg-empty" />
+  </g>
+  <text x="874" y="201" text-anchor="end" class="text-mono" font-size="12">4%</text>
+</svg>

@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-label="Chakratharie V Mixtape Hero">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; }
+      .cassette-body { fill: #161b22; stroke: #2b313a; stroke-width: 2; }
+      .cassette-inner { fill: #11151b; stroke: #252b33; stroke-width: 1.5; }
+      .label-cream { fill: #f7f4e9; }
+      .label-gold { fill: #f5dc5c; }
+      .window-dark { fill: #0c0f14; stroke: #2b313a; stroke-width: 1.5; }
+      .text-dark { fill: #14171c; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .text-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .text-light { fill: #e6edf3; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .text-muted { fill: #7d8590; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .text-gold { fill: #f5dc5c; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes pulseBar {
+        0%, 100% { transform: scaleY(1); opacity: 0.9; }
+        50% { transform: scaleY(0.45); opacity: 0.55; }
+      }
+      @keyframes blinkDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .reel-left {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: spin 6s linear infinite;
+      }
+      .reel-right {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: spin 6s linear infinite;
+      }
+      .eq-bar {
+        transform-box: fill-box;
+        transform-origin: bottom;
+        animation: pulseBar 1.8s ease-in-out infinite;
+      }
+      .eq-d1 { animation-delay: 0.0s; }
+      .eq-d2 { animation-delay: 0.25s; }
+      .eq-d3 { animation-delay: 0.5s; }
+      .eq-d4 { animation-delay: 0.75s; }
+      .eq-d5 { animation-delay: 1.0s; }
+      .eq-d6 { animation-delay: 1.25s; }
+      .live-dot { animation: blinkDot 1.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Outer Dark Card -->
+  <rect class="bg" x="0" y="0" width="900" height="400" rx="14" />
+
+  <!-- Cassette Shell (Left) -->
+  <rect class="cassette-body" x="34" y="28" width="420" height="252" rx="16" />
+  <!-- Corner Screws -->
+  <circle cx="52" cy="46" r="5" fill="#2b313a" />
+  <circle cx="436" cy="46" r="5" fill="#2b313a" />
+  <circle cx="52" cy="262" r="5" fill="#2b313a" />
+  <circle cx="436" cy="262" r="5" fill="#2b313a" />
+
+  <!-- Cream Label -->
+  <rect class="label-cream" x="56" y="48" width="376" height="148" rx="8" />
+  <!-- Gold Top Strip -->
+  <path d="M56,56 a8,8 0 0,1 8,-8 h360 a8,8 0 0,1 8,8 v22 h-376 z" class="label-gold" />
+  <text x="72" y="67" class="text-dark text-mono" font-size="11" font-weight="700" letter-spacing="1.2">SIDE A · JAVASCRIPT</text>
+
+  <!-- Title & Subtitle -->
+  <text x="72" y="106" class="text-dark" font-size="22" font-weight="800">Chakratharie V</text>
+  <text x="72" y="126" class="text-mono" fill="#5c594e" font-size="12">Greatest Hits, 2027</text>
+
+  <!-- Circular Crown Badge -->
+  <circle cx="394" cy="108" r="21" fill="#141820" stroke="#e2c84b" stroke-width="2" />
+  <path d="M385,113 L387,102 L391,107 L394,100 L397,107 L401,102 L403,113 Z" fill="#f5dc5c" />
+  <rect x="386" y="114.5" width="16" height="2.5" rx="1" fill="#f5dc5c" />
+
+  <!-- Cassette Tape Window -->
+  <rect class="window-dark" x="122" y="138" width="244" height="46" rx="23" />
+
+  <!-- Left Spinning Reel -->
+  <g class="reel-left">
+    <circle cx="152" cy="161" r="16" fill="#232830" stroke="#f5dc5c" stroke-width="1.5" />
+    <circle cx="152" cy="161" r="6" fill="#0c0f14" />
+    <rect x="150.5" y="146" width="3" height="6" rx="1" fill="#f7f4e9" />
+    <rect x="150.5" y="170" width="3" height="6" rx="1" fill="#f7f4e9" />
+    <rect x="137" y="159.5" width="6" height="3" rx="1" fill="#f7f4e9" />
+    <rect x="161" y="159.5" width="6" height="3" rx="1" fill="#f7f4e9" />
+  </g>
+
+  <!-- Tape Ribbon -->
+  <rect x="174" y="151" width="140" height="20" rx="4" fill="#1b2028" />
+  <line x1="180" y1="161" x2="308" y2="161" stroke="#3c434f" stroke-width="1" stroke-dasharray="6 4" />
+
+  <!-- Right Spinning Reel -->
+  <g class="reel-right">
+    <circle cx="336" cy="161" r="16" fill="#232830" stroke="#f5dc5c" stroke-width="1.5" />
+    <circle cx="336" cy="161" r="6" fill="#0c0f14" />
+    <rect x="334.5" y="146" width="3" height="6" rx="1" fill="#f7f4e9" />
+    <rect x="334.5" y="170" width="3" height="6" rx="1" fill="#f7f4e9" />
+    <rect x="321" y="159.5" width="6" height="3" rx="1" fill="#f7f4e9" />
+    <rect x="345" y="159.5" width="6" height="3" rx="1" fill="#f7f4e9" />
+  </g>
+
+  <!-- Now Playing Display -->
+  <rect class="cassette-inner" x="56" y="206" width="376" height="58" rx="8" />
+  <polygon class="live-dot" points="70,220 70,228 77,224" fill="#f5dc5c" />
+  <text x="83" y="228" class="text-gold" font-size="10" font-weight="700" letter-spacing="1.2">NOW PLAYING</text>
+  <text x="70" y="249" class="text-light" font-size="14" font-weight="700">RAG</text>
+  <text x="418" y="249" text-anchor="end" class="text-muted" font-size="11">★ 0 · Python</text>
+
+  <!-- Tracklist (Right) -->
+  <text x="490" y="54" class="text-muted" font-size="11" font-weight="700" letter-spacing="1.5">TRACKLIST</text>
+
+  <!-- Active Track 01 -->
+  <rect x="482" y="68" width="384" height="36" rx="6" fill="#161b22" stroke="#2b313a" stroke-width="1" />
+  <rect x="494" y="81" width="2.5" height="10" fill="#f5dc5c" class="eq-bar eq-d1" />
+  <rect x="498.5" y="78" width="2.5" height="13" fill="#f5dc5c" class="eq-bar eq-d3" />
+  <text x="510" y="90" class="text-gold" font-size="12" font-weight="700">01</text>
+  <text x="536" y="90" class="text-light" font-size="13" font-weight="600">RAG</text>
+  <text x="854" y="90" text-anchor="end" class="text-muted" font-size="12">★ 0</text>
+
+  <!-- Track 02 -->
+  <text x="510" y="128" class="text-muted" font-size="12">02</text>
+  <text x="536" y="128" class="text-light" font-size="13">movie_recommendation_syst</text>
+  <text x="854" y="128" text-anchor="end" class="text-muted" font-size="12">★ 0</text>
+
+  <!-- Track 03 -->
+  <text x="510" y="162" class="text-muted" font-size="12">03</text>
+  <text x="536" y="162" class="text-light" font-size="13">cardioai-ecg-arrhythmia-pl</text>
+  <text x="854" y="162" text-anchor="end" class="text-muted" font-size="12">★ 0</text>
+
+  <!-- Track 04 -->
+  <text x="510" y="196" class="text-muted" font-size="12">04</text>
+  <text x="536" y="196" class="text-light" font-size="13">AI-mental-health-triage-an</text>
+  <text x="854" y="196" text-anchor="end" class="text-muted" font-size="12">★ 0</text>
+
+  <!-- 52-Week Equalizer Bars -->
+  <g transform="translate(34, 306)">
+    <!-- Baseline -->
+    <line x1="0" y1="54" x2="832" y2="54" stroke="#21262d" stroke-width="1" />
+    <!-- Staggered Equalizer Bars -->
+    <rect x="4"   y="44" width="10" height="10" rx="2" fill="#463f22" />
+    <rect x="20"  y="40" width="10" height="14" rx="2" fill="#6e622b" class="eq-bar eq-d1" />
+    <rect x="36"  y="46" width="10" height="8"  rx="2" fill="#463f22" />
+    <rect x="52"  y="32" width="10" height="22" rx="2" fill="#b49f3a" class="eq-bar eq-d2" />
+    <rect x="68"  y="46" width="10" height="8"  rx="2" fill="#463f22" />
+    <rect x="84"  y="36" width="10" height="18" rx="2" fill="#8b7c31" class="eq-bar eq-d3" />
+    <rect x="100" y="48" width="10" height="6"  rx="2" fill="#2e2a1a" />
+    <rect x="116" y="44" width="10" height="10" rx="2" fill="#463f22" />
+    <rect x="132" y="28" width="10" height="26" rx="2" fill="#d4be46" class="eq-bar eq-d4" />
+    <rect x="148" y="42" width="10" height="12" rx="2" fill="#6e622b" />
+    <rect x="164" y="46" width="10" height="8"  rx="2" fill="#463f22" />
+    <rect x="180" y="34" width="10" height="20" rx="2" fill="#a89438" class="eq-bar eq-d5" />
+    <rect x="196" y="48" width="10" height="6"  rx="2" fill="#2e2a1a" />
+    <rect x="212" y="42" width="10" height="12" rx="2" fill="#6e622b" />
+    <rect x="228" y="24" width="10" height="30" rx="2" fill="#f5dc5c" class="eq-bar eq-d6" />
+    <rect x="244" y="38" width="10" height="16" rx="2" fill="#8b7c31" />
+    <rect x="260" y="46" width="10" height="8"  rx="2" fill="#463f22" />
+    <rect x="276" y="44" width="10" height="10" rx="2" fill="#463f22" />
+    <rect x="292" y="30" width="10" height="24" rx="2" fill="#c7b242" class="eq-bar eq-d1" />
+    <rect x="308" y="42" width="10" height="12" rx="2" fill="#6e622b" />
+    <rect x="324" y="48" width="10" height="6"  rx="2" fill="#2e2a1a" />
+    <rect x="340" y="38" width="10" height="16" rx="2" fill="#8b7c31" class="eq-bar eq-d2" />
+    <rect x="356" y="46" width="10" height="8"  rx="2" fill="#463f22" />
+    <rect x="372" y="26" width="10" height="28" rx="2" fill="#f5dc5c" class="eq-bar eq-d3" />
+    <rect x="388" y="40" width="10" height="14" rx="2" fill="#6e622b" />
+    <rect x="404" y="46" width="10" height="8"  rx="2" fill="#463f22" />
+    <rect x="420" y="34" width="10" height="20" rx="2" fill="#a89438" class="eq-bar eq-d4" />
+    <rect x="436" y="44" width="10" height="10" rx="2" fill="#463f22" />
+    <rect x="452" y="48" width="10" height="6"  rx="2" fill="#2e2a1a" />
+    <rect x="468" y="36" width="10" height="18" rx="2" fill="#8b7c31" class="eq-bar eq-d5" />
+    <rect x="484" y="44" width="10" height="10" rx="2" fill="#463f22" />
+    <rect x="500" y="20" width="10" height="34" rx="2" fill="#f5dc5c" class="eq-bar eq-d6" />
+    <rect x="516" y="36" width="10" height="18" rx="2" fill="#8b7c31" />
+    <rect x="532" y="46" width="10" height="8"  rx="2" fill="#463f22" />
+    <rect x="548" y="42" width="10" height="12" rx="2" fill="#6e622b" class="eq-bar eq-d1" />
+    <rect x="564" y="30" width="10" height="24" rx="2" fill="#c7b242" class="eq-bar eq-d2" />
+    <rect x="580" y="44" width="10" height="10" rx="2" fill="#463f22" />
+    <rect x="596" y="48" width="10" height="6"  rx="2" fill="#2e2a1a" />
+    <rect x="612" y="34" width="10" height="20" rx="2" fill="#a89438" class="eq-bar eq-d3" />
+    <rect x="628" y="42" width="10" height="12" rx="2" fill="#6e622b" />
+    <rect x="644" y="46" width="10" height="8"  rx="2" fill="#463f22" />
+    <rect x="660" y="26" width="10" height="28" rx="2" fill="#f5dc5c" class="eq-bar eq-d4" />
+    <rect x="676" y="38" width="10" height="16" rx="2" fill="#8b7c31" />
+    <rect x="692" y="46" width="10" height="8"  rx="2" fill="#463f22" />
+    <rect x="708" y="32" width="10" height="22" rx="2" fill="#b49f3a" class="eq-bar eq-d5" />
+    <rect x="724" y="44" width="10" height="10" rx="2" fill="#463f22" />
+    <rect x="740" y="40" width="10" height="14" rx="2" fill="#6e622b" />
+    <rect x="756" y="22" width="10" height="32" rx="2" fill="#f5dc5c" class="eq-bar eq-d6" />
+    <rect x="772" y="36" width="10" height="18" rx="2" fill="#8b7c31" />
+    <rect x="788" y="16" width="10" height="38" rx="2" fill="#f5dc5c" class="eq-bar eq-d2" />
+    <rect x="804" y="34" width="10" height="20" rx="2" fill="#a89438" class="eq-bar eq-d4" />
+    <rect x="820" y="42" width="10" height="12" rx="2" fill="#6e622b" />
+  </g>
+
+  <!-- Equalizer Footer Caption -->
+  <text x="38" y="380" class="text-muted" font-size="11">equalizer: 52 weeks of contributions · 79 total</text>
+  <text x="862" y="380" text-anchor="end" class="text-muted" font-size="11">mixtape · chakratharie-06</text>
+</svg>
